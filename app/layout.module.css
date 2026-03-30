@@ -1,0 +1,16 @@
+.skipLink {
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-accent);
+  color: var(--color-bg-elevated);
+  font-weight: 600;
+  z-index: 10000;
+  transition: top var(--duration-normal) var(--ease-smooth);
+}
+
+.skipLink:focus {
+  top: var(--space-md);
+}

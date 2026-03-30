@@ -1,0 +1,134 @@
+.footer {
+  background: var(--color-text);
+  color: var(--color-bg-alt);
+  padding: var(--space-4xl) 0 var(--space-xl);
+  margin-top: var(--space-4xl);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-2xl);
+  margin-bottom: var(--space-2xl);
+  padding-bottom: var(--space-2xl);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (min-width: 481px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 769px) {
+  .grid {
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: var(--space-3xl);
+  }
+}
+
+.brand {
+  max-width: 320px;
+}
+
+.logo {
+  font-family: var(--font-brand);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--color-bg-elevated);
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: var(--space-md);
+  transition: color var(--duration-normal) var(--ease-smooth);
+  text-transform: uppercase;
+}
+
+.logo:hover {
+  color: var(--color-accent-light);
+}
+
+.tagline {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-lg);
+  color: var(--color-bg-elevated);
+}
+
+.linkList {
+  list-style: none;
+}
+
+.linkList li {
+  margin-bottom: var(--space-sm);
+}
+
+.link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all var(--duration-normal) var(--ease-smooth);
+  display: inline-block;
+}
+
+.link:hover {
+  color: var(--color-accent-light);
+  transform: translateX(4px);
+}
+
+.contactLink {
+  display: block;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.95rem;
+  margin-bottom: var(--space-sm);
+  transition: all var(--duration-normal) var(--ease-smooth);
+}
+
+.contactLink:hover {
+  color: var(--color-accent-light);
+}
+
+.social {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: rgba(255, 255, 255, 0.8);
+  transition: all var(--duration-normal) var(--ease-smooth);
+}
+
+.socialLink:hover {
+  color: var(--color-accent-light);
+  transform: scale(1.15);
+}
+
+.bottom {
+  text-align: center;
+}
+
+.copyright {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.6);
+}
